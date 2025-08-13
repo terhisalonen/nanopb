@@ -3,8 +3,8 @@
  */
 
 #include <stdio.h>
-#include "unittests.h"
-#include "package_initials.pb.h"
+#include <unittests.h>
+#include <package_initials.pb.h>
 
 int main()
 {
